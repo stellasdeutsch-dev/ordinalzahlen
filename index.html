@@ -1359,7 +1359,7 @@ function ordiInit(){
   }
 
   /* ---------- 1-19 machine ---------- */
-  var EX19 = {2:'der zweite Platz · второе место',4:'der vierte Stock · четвёртый этаж',5:'die fünfte Klasse · пятый класс',6:'der sechste Sinn · шестое чувство',9:'die neunte Sinfonie · Девятая симфония',10:'der zehnte Versuch · десятая попытка',11:'die elfte Stunde · одиннадцатый час',12:'der zwölfte Monat · двенадцатый месяц',13:'der dreizehnte Termin · тринадцатый термин',16:'der sechzehnte Geburtstag · шестнадцатилетие',19:'das neunzehnte Jahrhundert · XIX век',1:'der erste Kuss · первый поцелуй',3:'der dritte Versuch · третья попытка',7:'der siebte Himmel · седьмое небо',8:'die achte Woche · восьмая неделя',14:'der vierzehnte Oktober · 14 октября',15:'die fünfzehnte Runde · пятнадцатый раунд',17:'die siebzehnte Etage · семнадцатый этаж',18:'der achtzehnte Geburtstag · совершеннолетие'};
+  var EX19 = {2:'der zweite Platz · второе место',4:'der vierte Stock · 5-й этаж по-нашему',5:'die fünfte Klasse · пятый класс',6:'der sechste Sinn · шестое чувство',9:'die neunte Sinfonie · Девятая симфония',10:'der zehnte Versuch · десятая попытка',11:'die elfte Stunde · одиннадцатый час',12:'der zwölfte Monat · двенадцатый месяц',13:'der dreizehnte Termin · тринадцатый термин',16:'der sechzehnte Geburtstag · шестнадцатилетие',19:'das neunzehnte Jahrhundert · XIX век',1:'der erste Kuss · первый поцелуй',3:'der dritte Versuch · третья попытка',7:'der siebte Himmel · седьмое небо',8:'die achte Woche · восьмая неделя',14:'der vierzehnte Oktober · 14 октября',15:'die fünfzehnte Runde · пятнадцатый раунд',17:'die siebzehnte Etage · 18-й этаж по-нашему',18:'der achtzehnte Geburtstag · совершеннолетие'};
   var mSeq = [2,4,5,6,9,10,11,12,16,19], mi = 0, mTouched = false, mT = null, mTl = null;
   var numsBox = $('#nums');
   for(var n=1;n<=19;n++) numsBox.insertAdjacentHTML('beforeend', '<button type="button" data-n="'+n+'" class="'+(IRR[n]?'rb':'')+'" aria-pressed="false">'+n+'</button>');
@@ -1637,7 +1637,7 @@ function ordiInit(){
     {p:'der zweit', n:'Tag', c:'e', ru:'второй день', x:'der + Nominativ → -e. Одна из пяти клеток.'},
     {p:'am zweit', n:'Tag', c:'en', ru:'во второй день', x:'am = an dem → Dativ → всегда -en.'},
     {p:'die erst', n:'Liebe', c:'e', ru:'первая любовь', x:'die, женский род, Nominativ → -e.'},
-    {p:'den erst', n:'Kuss', c:'en', ru:'первый поцелуй (Akk.)', x:'den это мужской Akkusativ → -en. Единственная Akk-клетка с -en.'},
+    {p:'den erst', n:'Kuss', c:'en', ru:'первый поцелуй (Akk.)', x:'den это мужской Akkusativ → -en. Остальные Akk-клетки единственного числа с -e.'},
     {p:'das dritt', n:'Bier', c:'e', ru:'третье пиво', x:'das, Nominativ или Akkusativ → -e. Пиво не меняет окончание. Только тебя.'},
     {p:'mit dem dritt', n:'Bier', c:'en', ru:'с третьим пивом', x:'mit → Dativ → -en.'},
     {p:'die fünft', n:'Klasse', c:'e', ru:'пятый класс', x:'die + Nominativ → -e.'},
