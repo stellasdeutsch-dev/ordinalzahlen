@@ -18,7 +18,6 @@
 @font-face{font-family:'Rubik';font-style:normal;font-weight:800 900;font-display:swap;src:url(assets/fonts/rubik-cyrillic.woff2) format('woff2');unicode-range:U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116}
 @font-face{font-family:'Rubik';font-style:normal;font-weight:800 900;font-display:swap;src:url(assets/fonts/rubik-latin.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
 </style>
-<script defer src="assets/gsap-bundle.min.js"></script>
 
 <style>
 :root{
@@ -585,6 +584,90 @@ input[type=range]::-moz-range-thumb{width:28px;height:28px;border-radius:50%;bac
 }
 </style>
 
+<style data-polish>
+/* --- sizes, contrast, phone first --- */
+:root{--mute:#6A6A64;--coralD:#CF3A2A;--paper:url(media/tx-paper.webp);--ordi:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 120'%3E%3Cellipse cx='84' cy='22' rx='9' ry='16' transform='rotate(18 84 22)'/%3E%3Cellipse cx='99' cy='35' rx='8' ry='14' transform='rotate(64 99 35)'/%3E%3Ccircle cx='58' cy='66' r='46'/%3E%3C/svg%3E")}
+.topbar{-webkit-backdrop-filter:none;backdrop-filter:none}
+.chip{font-size:14px;display:inline-flex;align-items:center;min-height:44px;padding:0 14px}
+.vbtn{width:44px;height:44px}
+.eyebrow{font-size:14px}
+.legend,.mo small,.vi span,.mini span,.cinfo span,.qtop,.fi .hint,.score span,.co small,.rlab,.qp .num,.vmeta span,.qh,.eecard .ru,.exh h3 small{font-size:14px}
+.stat span,.foot,.olist button small,.dtable .h{font-size:13px}.foot{color:var(--mute)}
+.dtable .c small{font-size:14px;opacity:.95}
+.dtable .c.e,.steps button[aria-pressed="true"],.btn.coral,.lead,.olist button[aria-pressed="true"],.qo button.ok,.fi input.ok{background:var(--coralD)}
+.qchips button.rb,.nums button.rb{color:var(--coralD)}
+.msg{font-size:15px}.msg.de{background:var(--coralD)}.msg.de small{font-size:12px;opacity:.95}
+.bcol.ru div small,.bcol.de div small{font-size:13px}.bcol div{font-size:15px}.bcol.ru div,.bcol.de div{color:#75756e}.bcol div.on,.bcol.ru div.on,.bcol.de div.on{color:#111}
+.cgridd .wd{font-size:12px}.cgridd button{font-size:14px}.modes button{height:44px;font-size:14px;flex:1 1 auto}.cout .ru,.cout .num{font-size:14px}.cal h5 small{font-size:13px}
+.say{position:relative;width:40px;height:40px}.say::after{content:"";position:absolute;inset:-4px}
+.btn.sm{height:48px;font-size:16px}.seg button{height:46px;font-size:15px}.steps button,.qchips button{height:46px;font-size:15px}.fr button{height:48px}
+.qz{min-height:400px}
+.btn:hover{background:#414844}.btn.ghost:hover,.nums button:hover:not([aria-pressed=true]),.fr button:hover:not([aria-pressed=true]){background:#fff}.btn.coral:hover{background:#b52f21}
+.nums button:active,.qchips button:active,.steps button:active,.panel button:active,.fr button:active,.qo button:active,.eebtn button:active,.cgridd button:active{scale:.95}
+.vplay span,.circ{animation:none}
+@media (max-width:899px){
+  .steps{display:grid;grid-template-columns:1fr 1fr;overflow:visible}
+  section.sec{padding:72px 0 28px}
+  .hcard{height:clamp(270px,calc(100svh - 462px),560px);padding-bottom:0}
+  .hero{padding-top:12px}
+  .hphone{width:min(62%,250px)}
+  .stk.s1{top:auto;bottom:4%;left:2%;rotate:-7deg}
+  .hmeta{margin-top:18px;gap:12px}.hmeta h1{font-size:clamp(28px,7.7vw,40px)}.hmeta h1 small{font-size:14px;margin-bottom:6px}
+  .hmeta .row{flex-wrap:nowrap}.hmeta .btn{flex:1 1 auto;padding:0 14px;height:56px;white-space:nowrap}
+  .fi .row .btn{flex:1}
+}
+
+/* --- paper on the cards --- */
+.board,.co,.mini,.fi,.rdet,.eecard,.mo,.stat,.vi{background-image:linear-gradient(rgba(255,255,255,.62),rgba(255,255,255,.62)),var(--paper);background-size:256px}
+.board.olive,.hcard,.ty{background-image:linear-gradient(rgba(236,240,218,.55),rgba(236,240,218,.55)),var(--paper);background-size:256px}
+.board.mint,.cheatwrap,.qz{background-image:linear-gradient(rgba(234,243,234,.55),rgba(234,243,234,.55)),var(--paper);background-size:256px}
+.stk{box-shadow:0 5px 0 -1px rgba(20,20,20,.16)}
+
+/* --- photos cut in the shape of Ordi --- */
+.oph{position:relative;width:min(60vw,250px);aspect-ratio:1;margin:0 auto 18px}
+.oph .m{position:absolute;inset:0;-webkit-mask:var(--ordi) center/100% 100% no-repeat;mask:var(--ordi) center/100% 100% no-repeat;overflow:hidden;background:var(--coral)}
+.oph .m img{position:absolute;left:-10%;top:-6%;width:122%;height:122%;max-width:none;object-fit:cover}
+.oph::before{content:"";position:absolute;inset:0;translate:9px 9px;background:var(--coral);-webkit-mask:var(--ordi) center/100% 100% no-repeat;mask:var(--ordi) center/100% 100% no-repeat}
+.oph .stp{position:absolute;display:grid;place-items:center;width:74px;height:74px;border-radius:50%;border:3px solid var(--coralD);color:var(--coralD);background:var(--bg);font-weight:900;font-size:27px;letter-spacing:-.04em;rotate:-12deg}
+.oph .stp::after{content:"";position:absolute;inset:4px;border-radius:50%;border:1.5px dashed currentColor}
+.oph .a{left:-10px;bottom:22px;color:#6A6A64;border-color:#8d8d86}.oph .a i{position:absolute;left:-6px;right:-6px;top:50%;height:4px;border-radius:4px;background:var(--coralD);rotate:14deg;transform-origin:0 50%}
+.oph .b{right:-20px;bottom:-10px;width:88px;height:88px;font-size:33px;rotate:9deg}
+#story .oph{float:right;width:min(38vw,150px);margin:-8px 4px 6px 12px}
+#story .oph .stp{width:52px;height:52px;font-size:19px}#story .oph .b{width:60px;height:60px;font-size:22px;right:-6px}
+#floors .oph{margin:4px auto 26px}
+@media (min-width:900px){#story .oph{width:250px;margin:-60px 40px 0 20px}#story .oph .stp{width:84px;height:84px;font-size:30px}#story .oph .b{width:100px;height:100px;font-size:37px}#floors .oph{margin:20px 0 0;width:260px}}
+
+/* --- number tickets: from 20 the stamp changes --- */
+.tix{position:relative;margin:4px auto 22px;max-width:460px;height:366px;cursor:pointer;touch-action:manipulation}
+.tix .box{position:absolute;left:0;right:0;top:0;height:84px;border-radius:22px;background:#2b2f2c;box-shadow:inset 0 3px 0 rgba(255,255,255,.12),0 8px 0 -3px #171917;z-index:3;display:flex;align-items:center;gap:12px;padding:0 16px}
+.tix .led{background:#101410;color:var(--lime);border-radius:10px;padding:8px 14px;font-weight:900;font-size:30px;line-height:1;letter-spacing:.02em;min-width:74px;text-align:center}
+.tix .lamp{margin-left:auto;display:flex;gap:8px}.tix .lamp b{padding:9px 12px;border-radius:10px;background:#454b47;color:#c9cec9;font-size:16px;line-height:1}
+.tix .lamp b.on.te{background:var(--coral);color:#1d0a07}.tix .lamp b.on.st{background:var(--indigo);color:#fff}
+.tix .slot{position:absolute;left:14%;right:14%;bottom:-3px;height:7px;border-radius:7px;background:#0b0d0b}
+.tix .win{position:absolute;left:0;right:0;top:83px;height:200px;overflow:hidden;z-index:2}
+.tkt{position:absolute;left:14%;right:14%;top:0;height:156px;background:linear-gradient(rgba(255,253,244,.5),rgba(255,253,244,.5)),var(--paper) 0 0/256px,#FFF9E6;box-shadow:0 10px 14px -10px rgba(40,30,20,.55);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;-webkit-mask:linear-gradient(#000,#000) 0 0/100% calc(100% - 7px) no-repeat,radial-gradient(circle at 6px 0,#000 5.6px,transparent 6px) 0 100%/12px 7px repeat-x;mask:linear-gradient(#000,#000) 0 0/100% calc(100% - 7px) no-repeat,radial-gradient(circle at 6px 0,#000 5.6px,transparent 6px) 0 100%/12px 7px repeat-x}
+.tkt .d{font-weight:900;font-size:56px;line-height:1;letter-spacing:-.05em}
+.tkt .w{font-weight:800;font-size:clamp(21px,6.2vw,28px);letter-spacing:-.03em;white-space:nowrap}
+.tkt .w b{display:inline-block;color:var(--coralD)}.tkt.st .w b{color:var(--indigo)}
+.tix .hnd{position:absolute;left:50%;top:0;width:70px;margin-left:-35px;z-index:4;opacity:0;pointer-events:none}
+.tix .hnd i{display:block;width:26px;height:46px;margin:0 auto -4px;border-radius:13px 13px 4px 4px;background:#8a5a3b;box-shadow:inset -5px 0 0 rgba(0,0,0,.18)}
+.tix .hnd b{display:grid;place-items:center;height:34px;border-radius:8px;background:var(--coral);color:#1d0a07;font-size:20px;line-height:1}
+.tix .hnd.st b{background:var(--indigo);color:#fff}
+.tix .row4{position:absolute;left:0;right:0;bottom:0;display:grid;grid-template-columns:1fr 1fr 18px 1fr 1fr;gap:6px;align-items:end}
+.stub{border-radius:12px;padding:9px 4px;text-align:center;font-weight:900;font-size:21px;line-height:1.05;background:var(--coral3);color:var(--coralD);transform-origin:50% 100%}
+.stub.st{background:#E3E2FB;color:var(--indigo)}.stub small{display:block;font-size:14px;font-weight:700}
+.tix .cut{align-self:stretch;width:3px;justify-self:center;background:repeating-linear-gradient(#141414 0 6px,transparent 6px 11px);border-radius:3px}
+
+@media (prefers-reduced-motion:no-preference){
+  .qo button.ok,.eebtn button.ok{animation:okk .42s cubic-bezier(.22,1,.36,1)}
+  .qo button.bad,.eebtn button.bad{animation:noo .36s ease}
+}
+@keyframes okk{0%{transform:scale(.95)}50%{transform:scale(1.04)}100%{transform:none}}
+@keyframes noo{25%{transform:translateX(-6px)}75%{transform:translateX(6px)}}
+.hmeta h1{text-wrap:balance}
+@media (min-width:900px){.steps{flex-wrap:wrap;overflow:visible}}
+</style>
+<script defer src="assets/gsap-bundle.min.js"></script>
 </head>
 <body>
 
@@ -1637,7 +1720,7 @@ function ordiInit(){
     {p:'der zweit', n:'Tag', c:'e', ru:'второй день', x:'der + Nominativ → -e. Одна из пяти клеток.'},
     {p:'am zweit', n:'Tag', c:'en', ru:'во второй день', x:'am = an dem → Dativ → всегда -en.'},
     {p:'die erst', n:'Liebe', c:'e', ru:'первая любовь', x:'die, женский род, Nominativ → -e.'},
-    {p:'den erst', n:'Kuss', c:'en', ru:'первый поцелуй (Akk.)', x:'den это мужской Akkusativ → -en. Единственная Akk-клетка с -en.'},
+    {p:'den erst', n:'Kuss', c:'en', ru:'первый поцелуй (Akk.)', x:'den это мужской Akkusativ → -en. В единственном числе это единственная Akk-клетка с -en.'},
     {p:'das dritt', n:'Bier', c:'e', ru:'третье пиво', x:'das, Nominativ или Akkusativ → -e. Пиво не меняет окончание. Только тебя.'},
     {p:'mit dem dritt', n:'Bier', c:'en', ru:'с третьим пивом', x:'mit → Dativ → -en.'},
     {p:'die fünft', n:'Klasse', c:'e', ru:'пятый класс', x:'die + Nominativ → -e.'},
@@ -1726,5 +1809,67 @@ function ordiInit(){
 if(document.readyState === 'loading') document.addEventListener('DOMContentLoaded', ordiInit); else ordiInit();
 </script>
 
+<script data-polish>
+(function(){
+  function $(s, r){ return (r || document).querySelector(s); }
+  function $$(s, r){ return Array.prototype.slice.call((r || document).querySelectorAll(s)); }
+  var still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function box(c, h){ var d = document.createElement('div'); d.className = c; d.setAttribute('aria-hidden', 'true'); d.innerHTML = h; return d; }
+  function img(n){ return '<div class="m"><img src="media/' + n + '.webp" width="520" height="520" alt="" loading="lazy" decoding="async"></div>'; }
+
+  /* photos in the shape of the hero; the wrong date and the right one */
+  var st = $('#story .eyebrow'), fl = $('#floors .mega'), ph1, ph2;
+  if(st){ ph1 = box('oph', img('praxis') + '<span class="stp a">3.<i></i></span><span class="stp b">23.</span>'); st.parentNode.insertBefore(ph1, st); }
+  if(fl){ ph2 = box('oph', img('treppe')); var last = $$('#floors .lede').pop(); last.parentNode.insertBefore(ph2, last.nextSibling); }
+
+  /* ticket printer: 18, 19 get -te, from 20 the stamp is -ste */
+  var T = [['18', 'achtzehn', 'te'], ['19', 'neunzehn', 'te'], ['20', 'zwanzig', 'ste'], ['21', 'einundzwanzig', 'ste']], host = $('#ste .board'), tix;
+  function tk(t){ return '<div class="tkt' + (t[2] === 'ste' ? ' st' : '') + '"><span class="d">' + t[0] + '.</span><span class="w">' + t[1] + '<b>' + t[2] + '</b></span></div>'; }
+  if(host){
+    var stub = T.map(function(t){ return '<div class="stub' + (t[2] === 'ste' ? ' st' : '') + '">' + t[0] + '.<small>-' + t[2] + '</small></div>'; }); stub.splice(2, 0, '<div class="cut"></div>');
+    tix = box('tix', '<div class="box"><span class="led">21</span><div class="lamp"><b class="te">-te</b><b class="st on">-ste</b></div><div class="slot"></div></div><div class="win">' + tk(T[3]) + '</div><div class="hnd"><i></i><b></b></div><div class="row4">' + stub.join('') + '</div>');
+    host.parentNode.insertBefore(tix, host);
+    var col = document.createElement('div'); host.parentNode.insertBefore(col, tix); col.appendChild(tix); col.appendChild(host);
+  }
+
+  function motion(){
+    var G = window.gsap; if(still || !G || !window.ScrollTrigger) return;
+    if(ph1){
+      G.fromTo($('img', ph1), {scale:1.18, xPercent:-4}, {scale:1, xPercent:4, ease:'none', scrollTrigger:{trigger:ph1, start:'top bottom', end:'bottom top', scrub:.5}});
+      G.timeline({scrollTrigger:{trigger:ph1, start:'top 72%', once:true}})
+        .from($('.a', ph1), {scale:2.4, opacity:0, duration:.28, ease:'power3.in'}).from($('.a i', ph1), {scaleX:0, duration:.35, ease:'power2.inOut'}, '+=.45').from($('.b', ph1), {scale:2.6, opacity:0, duration:.28, ease:'power3.in'}, '+=.15').to(ph1, {rotation:2, duration:.07, yoyo:true, repeat:3}, '>');
+    }
+    if(ph2) G.fromTo($('img', ph2), {rotation:-70, scale:1.32}, {rotation:80, scale:1.32, ease:'none', scrollTrigger:{trigger:ph2, start:'top bottom', end:'bottom top', scrub:.6}});
+    var ph = $('.hphone'); if(ph) G.to(ph, {yPercent:-12, ease:'none', scrollTrigger:{trigger:'.hcard', start:'top 70px', end:'bottom top', scrub:true}});
+    if($('.wordmark')) G.to('.wordmark', {yPercent:26, ease:'none', scrollTrigger:{trigger:'.hcard', start:'top 70px', end:'bottom top', scrub:true}});
+
+    if(!tix) return;
+    var win = $('.win', tix), hnd = $('.hnd', tix), hb = $('b', hnd), led = $('.led', tix), lte = $('.lamp .te', tix), lst = $('.lamp .st', tix), stubs = $$('.stub', tix), cut = $('.cut', tix), tl;
+    function play(){
+      if(tl) tl.kill(); G.set([hnd, stubs, cut, tix], {clearProps:'transform,opacity'}); G.set(stubs, {opacity:0}); G.set(cut, {scaleY:0});
+      win.innerHTML = T.map(tk).join(''); var t = $$('.tkt', win); G.set(t, {yPercent:-104});
+      tl = G.timeline();
+      T.forEach(function(x, i){
+        var s = x[2] === 'ste', e = t[i], tail = $('.w b', e), at = i*1.75 + .2;
+        tl.add(function(){ led.textContent = x[0]; lte.classList.toggle('on', !s); lst.classList.toggle('on', s); hb.textContent = '-' + x[2]; hnd.classList.toggle('st', s); }, at)
+          .fromTo(led, {scaleY:.2}, {scaleY:1, duration:.16}, at)
+          .set(tail, {opacity:0}, at)
+          .to(e, {yPercent:0, duration:.55, ease:'steps(7)'}, at + .05);
+        if(i === 2) tl.fromTo(lst, {scale:1}, {scale:1.25, duration:.14, yoyo:true, repeat:3}, at).to(cut, {scaleY:1, duration:.4, ease:'power2.out'}, at);
+        tl.fromTo(hnd, {y:20, x:60, opacity:0, rotation:14}, {y:96, x:60, opacity:1, rotation:0, duration:.22, ease:'power2.out', immediateRender:false}, at + .62)
+          .to(hnd, {y:130, duration:.12, ease:'power3.in'}, at + .86)
+          .set(tail, {opacity:1}, at + .98)
+          .to(tix, {y:4, duration:.05, yoyo:true, repeat:1}, at + .97)
+          .to(hnd, {y:70, opacity:0, duration:.24, ease:'power2.in'}, at + 1.06)
+          .fromTo(tail, {scale:1.45}, {scale:1, duration:.4, ease:'back.out(3)', immediateRender:false}, at + .98);
+        if(i < 3) tl.to(e, {yPercent:130, rotation:i%2 ? 9 : -9, duration:.36, ease:'power2.in'}, at + 1.42);
+        tl.to(stubs[i], {opacity:1, duration:.01}, at + 1.6).fromTo(stubs[i], {scaleY:.3, y:-14}, {scaleY:1, y:0, duration:.45, ease:'back.out(2.4)', immediateRender:false}, at + 1.6);
+      });
+    }
+    ScrollTrigger.create({trigger:tix, start:'top 58%', once:true, onEnter:play}); tix.addEventListener('click', play);
+  }
+  if(document.readyState === 'loading') document.addEventListener('DOMContentLoaded', motion); else motion();
+})();
+</script>
 </body>
 </html>
